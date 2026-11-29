@@ -4,9 +4,9 @@ title: Archived tools
 type: index
 status: stable
 created: 2026-05-15
-updated: 2026-11-28
+updated: 2026-11-29
 total_active: 0
-total_archived: 79
+total_archived: 78
 ---
 
 # Archived tools
@@ -46,7 +46,6 @@ Repos that are archived on GitHub, removed, or stale (no push in >3 years), or t
 | lampepfl-dotty-macro-examples | lampepfl/dotty-macro-examples | https://github.com/lampepfl/dotty-macro-examples | Various tasks solved via metaprogramming in Dotty | Scala | 136 | 2022-09-12 |  |  | developer-tooling,scala | archived | 2026-05-17 | stale |
 | lemastero-scala-typeclassopedia | lemastero/scala_typeclassopedia | https://github.com/lemastero/scala_typeclassopedia | Abstractions from Category theory with simple description & implementation, links to further resources | Scala | 386 | 2024-12-05 |  |  | developer-tooling,fp-scala,scala | archived | 2026-05-17 | user_unstarred |
 | longbridge-gpui-component | longbridge/gpui-component | https://github.com/longbridge/gpui-component | Rust GUI components for building fantastic cross-platform desktop application by using GPUI | Rust | 11459 | 2026-05-17 | unsorted | unsorted | developer-tooling,rust | archived | 2026-09-15 | user_unstarred |
-| mattzcarey-shippie | mattzcarey/shippie | https://github.com/mattzcarey/shippie | Extendable code review and QA agent that comments on pull requests and runs as a CI step or MCP-connected tool. | TypeScript | 2536 | 2026-10-21 | code-review-automation | tool | agents,ai-applications,code-review,developer-tooling,typescript | archived | 2026-11-28 | user_unstarred |
 | mguenther-idem | mguenther/idem | https://github.com/mguenther/idem | Idem provides decentralized k-ordered ID generation | Java | 14 | 2020-10-13 |  |  | developer-tooling | archived | 2026-05-17 | stale |
 | microsoft-presidio | microsoft/presidio | https://github.com/microsoft/presidio | An open-source framework for detecting, redacting, masking, and anonymizing sensitive data (PII) across text, images, an | Python | 8102 | 2026-05-17 | unsorted | unsorted | developer-tooling,python | archived | 2026-09-15 | user_unstarred |
 | mmenestret-fp-resources | mmenestret/fp-resources | https://github.com/mmenestret/fp-resources | Functional programming great resources |  | 485 | 2020-04-17 |  |  | developer-tooling,fp-scala,scala | archived | 2026-05-17 | stale |
