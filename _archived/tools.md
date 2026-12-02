@@ -4,9 +4,9 @@ title: Archived tools
 type: index
 status: stable
 created: 2026-05-15
-updated: 2026-11-30
+updated: 2026-12-02
 total_active: 0
-total_archived: 78
+total_archived: 79
 ---
 
 # Archived tools
@@ -81,6 +81,7 @@ Repos that are archived on GitHub, removed, or stale (no push in >3 years), or t
 | utkarshkukreti-speculate-rs | utkarshkukreti/speculate.rs | https://github.com/utkarshkukreti/speculate.rs | An RSpec inspired minimal testing framework for Rust | Rust | 275 | 2023-05-10 |  |  | developer-tooling,rust | archived | 2026-05-17 | stale |
 | utkarshkukreti-speculate.rs | utkarshkukreti/speculate.rs | https://github.com/utkarshkukreti/speculate.rs | An RSpec inspired minimal testing framework for Rust. | Rust | 275 | 2023-05-10 | async-runtimes | unsorted | language-runtimes,rust | archived | 2026-09-15 | stale |
 | vaaaaanquish-awesome-rust-machinelearning | vaaaaanquish/Awesome-Rust-MachineLearning | https://github.com/vaaaaanquish/Awesome-Rust-MachineLearning | Curated list of machine learning in Rust: crates for deep learning, NLP and image processing, plus papers, talks and discussions. | JavaScript | 2270 | 2023-09-25 | awesome-lists | content | ai-applications,machine-learning,rust | archived | 2026-09-25 | stale |
+| vectorize-io-hindsight | vectorize-io/hindsight | https://github.com/vectorize-io/hindsight | Agent memory service with Python and TypeScript clients that distils past conversations and tool runs into memory an agent can learn from. | Python | 64266 | 2026-11-30 | agent-memory | tool | agent-memory,agents,ai-applications,llm,python | archived | 2026-12-02 | user_unstarred |
 | vladkopanev-zio-saga | VladKopanev/zio-saga | https://github.com/VladKopanev/zio-saga | Purely Functional Transaction Management In Scala With ZIO | Scala | 230 | 2023-09-14 |  |  | concurrency,distributed-systems,fp-rust,fp-scala,scala | archived | 2026-05-17 | repo_archived |
 | wgmouton-scala-project | wgmouton/scala-project | https://github.com/wgmouton/scala-project |  | Scala | 1 | 2022-08-16 |  |  | developer-tooling,scala | archived | 2026-05-17 | stale |
 | wheaties-twotails | wheaties/TwoTails | https://github.com/wheaties/TwoTails | A Scala compiler plugin for mutual tail recursion | Scala | 88 | 2020-01-13 |  |  | language-runtimes,scala | archived | 2026-05-17 | stale |
