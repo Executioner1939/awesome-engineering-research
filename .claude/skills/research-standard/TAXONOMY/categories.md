@@ -5,7 +5,7 @@ type: taxonomy
 status: stable
 confidence: high
 created: 2026-05-18
-updated: 2026-11-23
+updated: 2026-12-04
 ---
 
 # Fine-grained Categories
@@ -69,6 +69,7 @@ Empty sub-headings are dropped. Empty categories are dropped.
 | `rules-engines` | Business-rule and decision-table evaluation: Drools, Camunda DMN, json-rules-engine, Clara, decisions4s |
 | `file-formats` | Detecting, identifying and handling file formats and their metadata: Apache Tika, simplemagic, infer, tree_magic, EXIF and container readers |
 | `gpu-compute` | Writing, compiling and scheduling general-purpose GPU code: rust-cuda, rust-gpu, CUDA and SPIR-V compiler backends, compute shaders, async-compute and GPU queue synchronisation, OpenCL and SYCL wrappers |
+| `ffi-bindings` | Cross-language FFI and foreign-binding generation: UniFFI, PyO3, cxx, napi-rs, SWIG, JNI and Panama wrappers |
 
 ## Distributed systems
 
@@ -237,6 +238,7 @@ Empty sub-headings are dropped. Empty categories are dropped.
 | `model-optimization` | Quantization, pruning, abliteration, low-memory inference: AirLLM, llm-compressor, heretic |
 | `motion-generation` | Generative models for human, character and humanoid-robot motion: Kimodo, MotionBricks, motion diffusion models, latent motion priors, text-to-motion and pose-constrained synthesis |
 | `generative-3d` | Generative models and agents that produce 3D geometry from text or images: TRELLIS, text-to-cad, Hunyuan3D, TripoSR, mesh and parametric-CAD synthesis |
+| `scientific-ml` | Machine-learning surrogates for scientific and engineering simulation: Graph Network Simulators, neural operators (FNO, DeepONet), physics-informed neural networks, learned CFD and molecular-dynamics models |
 
 ## Web extraction
 

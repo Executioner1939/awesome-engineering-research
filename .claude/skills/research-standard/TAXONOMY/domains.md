@@ -5,7 +5,7 @@ type: taxonomy
 status: stable
 confidence: high
 created: 2026-05-15
-updated: 2026-11-23
+updated: 2026-12-04
 ---
 
 # Subject Domains and Refinement Labels
@@ -60,7 +60,7 @@ Sub-area or technology specificity. May appear alongside any domain label. Group
 `llm`, `agents`, `rag`, `embeddings`, `mcp`, `tool-use`, `eval`, `agent-skills`, `coding-agents`, `prompt-engineering`, `generative-ui`, `spec-driven-development`, `multi-agent`, `knowledge-graph`, `agent-memory`
 
 ### Compilers / parsing / lang implementation
-`compilers`, `parsers`, `static-analysis`, `serialization`, `kernel-systems`, `ebpf`, `macros`
+`compilers`, `parsers`, `static-analysis`, `serialization`, `kernel-systems`, `ebpf`, `macros`, `ffi`
 
 ### Web / frontend specifics
 `web-perf`, `dom`, `wasm`, `react`, `react-native`, `svelte`, `data-viz`, `graphics-3d`, `animation`, `cms`
@@ -81,7 +81,7 @@ Sub-area or technology specificity. May appear alongside any domain label. Group
 `bioinformatics`, `genomics`
 
 ### Machine learning
-`machine-learning`, `computer-vision`, `object-detection`, `nlp`, `information-extraction`, `ocr`, `quantization`, `model-inference`, `motion-generation`, `robotics`, `generative-3d`
+`machine-learning`, `computer-vision`, `object-detection`, `nlp`, `information-extraction`, `ocr`, `quantization`, `model-inference`, `motion-generation`, `robotics`, `generative-3d`, `graph-neural-networks`, `simulation`
 
 ### Web extraction detail
 `web-scraping`, `crawling`, `browser-automation`, `anti-bot`, `document-extraction`
