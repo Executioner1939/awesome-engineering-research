@@ -4,9 +4,9 @@ title: Archived tools
 type: index
 status: stable
 created: 2026-05-15
-updated: 2026-12-04
+updated: 2026-12-05
 total_active: 0
-total_archived: 79
+total_archived: 80
 ---
 
 # Archived tools
@@ -60,6 +60,7 @@ Repos that are archived on GitHub, removed, or stale (no push in >3 years), or t
 | opencode-ai-opencode | opencode-ai/opencode | https://github.com/opencode-ai/opencode | A powerful AI coding agent | Go | 12586 | 2025-09-18 |  |  | agents,ai-applications,go,llm | archived | 2026-05-17 | repo_archived |
 | openlrsng-openlrsng | openLRSng/openLRSng | https://github.com/openLRSng/openLRSng | Configurable firmware for openLRS long-range radio transmitters and receivers used in RC aircraft. | C | 290 | 2018-11-22 | embedded-firmware | tool | c,drones,embedded,infrastructure,radio-sdr | archived | 2026-09-16 | stale |
 | openwallet-foundation-bifold-wallet | openwallet-foundation/bifold-wallet | https://github.com/openwallet-foundation/bifold-wallet | Extensible React Native digital wallet for holding and presenting verifiable credentials, usable as the base for a branded identity wallet. | TypeScript | 204 | 2026-11-04 | decentralized-identity | tool | react-native,security,typescript,verifiable-credentials | archived | 2026-11-25 | user_unstarred |
+| openwallet-foundation-credo-ts | openwallet-foundation/credo-ts | https://github.com/openwallet-foundation/credo-ts | TypeScript framework for decentralized identity, implementing DIDComm, AnonCreds and OpenID4VC so apps can issue, hold and verify credentials. | TypeScript | 363 | 2026-12-04 | decentralized-identity | framework | security,typescript,verifiable-credentials | archived | 2026-12-05 | user_unstarred |
 | p-e-w-heretic | p-e-w/heretic | https://github.com/p-e-w/heretic | Automatic abliteration tool that removes refusal behaviour from transformer language models without retraining them. | Python | 43434 | 2026-11-28 | model-optimization | tool | ai-applications,llm,model-inference,python | archived | 2026-11-28 | repo_archived |
 | pablosmedina-ckite | pablosmedina/ckite | https://github.com/pablosmedina/ckite | CKite - A JVM implementation of the Raft distributed consensus algorithm written in Scala | Scala | 216 | 2019-01-08 |  |  | distributed-systems,scala | archived | 2026-05-17 | repo_archived |
 | pawurb-channels-console | pawurb/channels-console | https://github.com/pawurb/channels-console | Real-time monitoring, metrics and logs for Rust channels | Rust | 368 | 2025-11-20 |  |  | observability,rust | archived | 2026-05-17 | repo_archived |
