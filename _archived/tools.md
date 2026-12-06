@@ -4,9 +4,9 @@ title: Archived tools
 type: index
 status: stable
 created: 2026-05-15
-updated: 2026-12-05
+updated: 2026-12-06
 total_active: 0
-total_archived: 80
+total_archived: 81
 ---
 
 # Archived tools
@@ -19,6 +19,7 @@ Repos that are archived on GitHub, removed, or stale (no push in >3 years), or t
 | affaan-m-everything-claude-code | affaan-m/everything-claude-code | https://github.com/affaan-m/everything-claude-code | The agent harness performance optimization system | JavaScript | 185560 | 2026-05-17 | agent-frameworks | unsorted | agents,ai-applications,developer-tooling,llm,security,typescript,web-perf | archived | 2026-09-15 | user_unstarred |
 | alexandru-scala-best-practices | alexandru/scala-best-practices | https://github.com/alexandru/scala-best-practices | A collection of Scala best practices |  | 4356 | 2022-11-09 |  |  | developer-tooling | archived | 2026-05-17 | stale |
 | amitkaps-hackermath | amitkaps/hackermath | https://github.com/amitkaps/hackermath | Introduction to Statistics and Basics of Mathematics for Data Science - The Hacker's Way | Jupyter Notebook | 1455 | 2017-11-26 |  |  | developer-tooling,python | archived | 2026-05-17 | stale |
+| anymorph-ai-claudable | anymorph-ai/Claudable | https://github.com/anymorph-ai/Claudable | Open-source web app builder that drives local CLI coding agents such as Claude Code, Codex and Gemini CLI to build and deploy products. | TypeScript | 4051 | 2026-11-30 | coding-agents | tool | agents,ai-applications,coding-agents,typescript | archived | 2026-12-06 | user_unstarred |
 | aparo-awesome-zio | aparo/awesome-zio | https://github.com/aparo/awesome-zio | A big collection of useful ZIO links | Python | 138 | 2021-12-10 |  |  | developer-tooling,python | archived | 2026-05-17 | stale |
 | assistant-ui-tool-ui | assistant-ui/tool-ui | https://github.com/assistant-ui/tool-ui | UI components for rendering AI tool calls and MCP results inside chat interfaces. | TypeScript | 782 | 2026-08-31 | llm-interfaces | library | ai-applications,frontend,generative-ui,mcp,typescript | archived | 2026-09-26 | repo_archived |
 | brandonhimpfen-awesome-open-source-drone-firmware | brandonhimpfen/awesome-open-source-drone-firmware | https://github.com/brandonhimpfen/awesome-open-source-drone-firmware | Curated list of open-source drone firmware, flight controllers and UAV development tooling. | Python | 27 | 2026-09-06 | uav-drones | content | drones,embedded,infrastructure,uav | archived | 2026-11-18 | user_unstarred |
