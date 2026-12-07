@@ -5,7 +5,7 @@ type: taxonomy
 status: stable
 confidence: high
 created: 2026-05-15
-updated: 2026-12-04
+updated: 2026-12-07
 ---
 
 # Subject Domains and Refinement Labels
@@ -69,7 +69,7 @@ Sub-area or technology specificity. May appear alongside any domain label. Group
 `gpu`, `ray-tracing`, `shaders`, `vulkan`, `cuda`, `xr`
 
 ### Other
-`cli-tooling`, `error-handling`, `interviewing`, `engineering-management`, `algorithms`, `math`, `networking`, `http`, `websockets`, `payments`, `notifications`, `media-processing`, `streaming-media`, `diagramming`, `code-review`, `data-cleaning`, `entity-resolution`, `graph-processing`, `analytics`, `email`, `e-commerce`, `state-machines`, `blockchain`, `low-code`, `testing`, `webhooks`, `healthcare`, `fhir`, `fintech`, `market-data`
+`cli-tooling`, `error-handling`, `interviewing`, `engineering-management`, `algorithms`, `math`, `networking`, `http`, `websockets`, `payments`, `notifications`, `media-processing`, `streaming-media`, `diagramming`, `code-review`, `data-cleaning`, `entity-resolution`, `graph-processing`, `analytics`, `email`, `e-commerce`, `state-machines`, `blockchain`, `low-code`, `testing`, `webhooks`, `healthcare`, `fhir`, `fintech`, `market-data`, `open-data`
 
 ### Security operations
 `osint`, `pentesting`, `red-team`, `threat-intelligence`, `wordlists`, `dark-web`, `privacy`, `fingerprinting`, `anonymization`, `cryptography`, `compliance`, `verifiable-credentials`, `reverse-engineering`, `malware-analysis`, `ctf`

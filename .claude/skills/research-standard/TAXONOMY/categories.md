@@ -5,7 +5,7 @@ type: taxonomy
 status: stable
 confidence: high
 created: 2026-05-18
-updated: 2026-12-04
+updated: 2026-12-07
 ---
 
 # Fine-grained Categories
@@ -228,6 +228,7 @@ Empty sub-headings are dropped. Empty categories are dropped.
 | `learning-resources` | "build your own", system design primers, paper collections |
 | `interview-prep` | Interview question collections, behavioural prep |
 | `investigative-data` | Open investigative datasets and platforms: OpenSanctions, OpenAleph, FollowTheMoney, EveryPolitician |
+| `reference-datasets` | Machine-readable reference data corpora published as files: passport and visa requirement tables, ISO country and currency code lists, public-holiday calendars, airport and airline registries, tz database exports |
 
 ## Machine learning
 
