@@ -5,7 +5,7 @@ type: taxonomy
 status: stable
 confidence: high
 created: 2026-05-18
-updated: 2026-12-07
+updated: 2026-12-09
 ---
 
 # Fine-grained Categories
@@ -207,6 +207,7 @@ Empty sub-headings are dropped. Empty categories are dropped.
 | `vector-graphics` | 2D vector rendering and rasterisation: Anti-Grain Geometry, Skia, Cairo, resvg, tiny-skia, lyon, path stroking and scanline rasterisers |
 | `realtime-rendering` | Real-time GPU rendering engines and renderer-level graphics techniques: Vulkan and wgpu renderers, ray and path tracers, impostor and LOD systems, shadow and lighting pipelines, game-engine render backends |
 | `xr-vr` | Virtual, augmented and mixed-reality platform APIs and runtimes: OpenXR bindings and loaders, WebXR, OpenVR/SteamVR, headset session, swapchain and pose-tracking abstractions |
+| `cad-modeling` | Computer-aided design and solid-modelling applications and kernels: SolidCraft, FreeCAD, build123d, OpenCascade, BREP/STEP modelling and parametric sketch engines |
 
 ## Standards & specs
 
