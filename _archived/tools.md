@@ -6,7 +6,7 @@ status: stable
 created: 2026-05-15
 updated: 2026-12-12
 total_active: 0
-total_archived: 82
+total_archived: 84
 ---
 
 # Archived tools
@@ -47,6 +47,7 @@ Repos that are archived on GitHub, removed, or stale (no push in >3 years), or t
 | lampepfl-dotty-macro-examples | lampepfl/dotty-macro-examples | https://github.com/lampepfl/dotty-macro-examples | Various tasks solved via metaprogramming in Dotty | Scala | 136 | 2022-09-12 |  |  | developer-tooling,scala | archived | 2026-05-17 | stale |
 | lemastero-scala-typeclassopedia | lemastero/scala_typeclassopedia | https://github.com/lemastero/scala_typeclassopedia | Abstractions from Category theory with simple description & implementation, links to further resources | Scala | 386 | 2024-12-05 |  |  | developer-tooling,fp-scala,scala | archived | 2026-05-17 | user_unstarred |
 | longbridge-gpui-component | longbridge/gpui-component | https://github.com/longbridge/gpui-component | Rust GUI components for building fantastic cross-platform desktop application by using GPUI | Rust | 11459 | 2026-05-17 | unsorted | unsorted | developer-tooling,rust | archived | 2026-09-15 | user_unstarred |
+| mcxiaoke-awesome-kotlin | mcxiaoke/awesome-kotlin | https://github.com/mcxiaoke/awesome-kotlin | Curated list of Kotlin frameworks, libraries, tools and learning material, maintained with a regularly regenerated index by category. |  | 2886 | 2026-11-03 | awesome-lists | content | developer-tooling,java,kotlin,language-runtimes | archived | 2026-12-12 | repo_archived |
 | mguenther-idem | mguenther/idem | https://github.com/mguenther/idem | Idem provides decentralized k-ordered ID generation | Java | 14 | 2020-10-13 |  |  | developer-tooling | archived | 2026-05-17 | stale |
 | microsoft-presidio | microsoft/presidio | https://github.com/microsoft/presidio | An open-source framework for detecting, redacting, masking, and anonymizing sensitive data (PII) across text, images, an | Python | 8102 | 2026-05-17 | unsorted | unsorted | developer-tooling,python | archived | 2026-09-15 | user_unstarred |
 | mmenestret-fp-resources | mmenestret/fp-resources | https://github.com/mmenestret/fp-resources | Functional programming great resources |  | 485 | 2020-04-17 |  |  | developer-tooling,fp-scala,scala | archived | 2026-05-17 | stale |
@@ -60,6 +61,7 @@ Repos that are archived on GitHub, removed, or stale (no push in >3 years), or t
 | openbb-finance-openbb | OpenBB-finance/OpenBB | https://github.com/OpenBB-finance/OpenBB | Financial data platform for analysts, quants and AI agents | Python | 73682 | 2026-09-30 | agent-frameworks | framework | agents,ai-applications,python | archived | 2026-10-01 | user_unstarred |
 | opencode-ai-opencode | opencode-ai/opencode | https://github.com/opencode-ai/opencode | A powerful AI coding agent | Go | 12586 | 2025-09-18 |  |  | agents,ai-applications,go,llm | archived | 2026-05-17 | repo_archived |
 | openlrsng-openlrsng | openLRSng/openLRSng | https://github.com/openLRSng/openLRSng | Configurable firmware for openLRS long-range radio transmitters and receivers used in RC aircraft. | C | 290 | 2018-11-22 | embedded-firmware | tool | c,drones,embedded,infrastructure,radio-sdr | archived | 2026-09-16 | stale |
+| opensanctions-everypolitician.org | opensanctions/everypolitician.org | https://github.com/opensanctions/everypolitician.org | Site and dataset mapping political office-holders across countries, published as reusable structured data. | TypeScript | 27 | 2026-12-07 | investigative-data | tool | knowledge-systems,osint,typescript | archived | 2026-12-12 | user_unstarred |
 | openwallet-foundation-bifold-wallet | openwallet-foundation/bifold-wallet | https://github.com/openwallet-foundation/bifold-wallet | Extensible React Native digital wallet for holding and presenting verifiable credentials, usable as the base for a branded identity wallet. | TypeScript | 204 | 2026-11-04 | decentralized-identity | tool | react-native,security,typescript,verifiable-credentials | archived | 2026-11-25 | user_unstarred |
 | openwallet-foundation-credo-ts | openwallet-foundation/credo-ts | https://github.com/openwallet-foundation/credo-ts | TypeScript framework for decentralized identity, implementing DIDComm, AnonCreds and OpenID4VC so apps can issue, hold and verify credentials. | TypeScript | 363 | 2026-12-04 | decentralized-identity | framework | security,typescript,verifiable-credentials | archived | 2026-12-05 | user_unstarred |
 | p-e-w-heretic | p-e-w/heretic | https://github.com/p-e-w/heretic | Automatic abliteration tool that removes refusal behaviour from transformer language models without retraining them. | Python | 43434 | 2026-11-28 | model-optimization | tool | ai-applications,llm,model-inference,python | archived | 2026-11-28 | repo_archived |
