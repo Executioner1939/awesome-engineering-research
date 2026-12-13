@@ -4,9 +4,9 @@ title: Archived tools
 type: index
 status: stable
 created: 2026-05-15
-updated: 2026-12-12
+updated: 2026-12-13
 total_active: 0
-total_archived: 84
+total_archived: 85
 ---
 
 # Archived tools
@@ -28,6 +28,7 @@ Repos that are archived on GitHub, removed, or stale (no push in >3 years), or t
 | cbartosiak-bson-codecs-jsr310 | cbartosiak/bson-codecs-jsr310 | https://github.com/cbartosiak/bson-codecs-jsr310 | BSON codecs for Java 8 Date and Time API (JSR-310) | Java | 21 | 2019-09-02 |  |  | developer-tooling | archived | 2026-05-17 | stale |
 | charithe-flake4j | charithe/flake4j | https://github.com/charithe/flake4j | Java implementation of the Flake decentralized, k-ordered id generation algorithm | Java | 12 | 2018-12-04 |  |  | developer-tooling | archived | 2026-05-17 | stale |
 | dagrs-dev-dagrs | dagrs-dev/dagrs | https://github.com/dagrs-dev/dagrs | High-performance, Rust-based asynchronous task programming framework implementing Flow-Based Programming for scalable di | Rust | 479 | 2026-01-16 |  |  | async-runtimes,concurrency,developer-tooling,rust,web-perf | archived | 2026-05-17 | repo_archived |
+| daijro-camoufox | daijro/camoufox | https://github.com/daijro/camoufox | Firefox fork with patched fingerprinting surfaces, driven through Playwright for scraping sites that block headless browsers. | C++ | 14409 | 2026-12-12 | browser-automation | tool | anti-bot,browser-automation,cpp,web-extraction,web-scraping | archived | 2026-12-13 | user_unstarred |
 | densh-scala-offheap | densh/scala-offheap | https://github.com/densh/scala-offheap | Experimental type-safe off-heap memory for Scala | Scala | 531 | 2019-04-08 |  |  | developer-tooling,scala | archived | 2026-05-17 | repo_archived |
 | diesel-rs-diesel-async | diesel-rs/diesel_async | https://github.com/diesel-rs/diesel_async | Diesel async connection implementation | Rust | 809 | 2026-04-30 |  |  | async-runtimes,concurrency,developer-tooling,rust | archived | 2026-05-17 | user_unstarred |
 | diesel-rs-diesel_async | diesel-rs/diesel_async | https://github.com/diesel-rs/diesel_async | Diesel async connection implementation | Rust | 829 | 2026-11-24 | relational-databases | library | language-runtimes,rust | archived | 2026-11-24 | repo_archived |
