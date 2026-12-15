@@ -4,9 +4,9 @@ title: Archived tools
 type: index
 status: stable
 created: 2026-05-15
-updated: 2026-12-13
+updated: 2026-12-15
 total_active: 0
-total_archived: 85
+total_archived: 86
 ---
 
 # Archived tools
@@ -41,6 +41,7 @@ Repos that are archived on GitHub, removed, or stale (no push in >3 years), or t
 | hellgrenj-rumpel | hellgrenj/Rumpel | https://github.com/hellgrenj/Rumpel | Consumer-driven contract testing for JSON APIs that records what a consumer relies on and automatically verifies the provider against it. | C# | 100 | 2023-10-27 | testing-frameworks | tool | csharp,developer-tooling,http,testing | archived | 2026-10-27 | stale |
 | hishamhm-htop | hishamhm/htop | https://github.com/hishamhm/htop | htop is an interactive text-mode process viewer for Unix systems | C | 5903 | 2020-11-17 |  |  | developer-tooling | archived | 2026-05-17 | repo_archived |
 | hjacobs-kubernetes-failure-stories | hjacobs/kubernetes-failure-stories | https://github.com/hjacobs/kubernetes-failure-stories | Compilation of public failure/horror stories related to Kubernetes | HTML | 6208 | 2020-08-23 |  |  | infrastructure,kubernetes | archived | 2026-05-17 | repo_archived |
+| hyperledger-labs-acapy-java-client | hyperledger-labs/acapy-java-client | https://github.com/hyperledger-labs/acapy-java-client | Aries Cloud Agent Python Java Client Library | Java | 20 | 2023-12-14 | agent-frameworks | library | agents,ai-applications,infrastructure | archived | 2026-12-15 | stale |
 | inconshreveable-ngrok | inconshreveable/ngrok | https://github.com/inconshreveable/ngrok | Unified ingress for developers | Go | 24460 | 2024-04-26 |  |  | developer-tooling,go | archived | 2026-05-17 | repo_archived |
 | jap-company-fields | jap-company/fields | https://github.com/jap-company/fields | Scala validation library | Scala | 50 | 2022-08-09 |  |  | developer-tooling,fp-scala,scala | archived | 2026-05-17 | stale |
 | java-json-tools-jackson-coreutils | java-json-tools/jackson-coreutils | https://github.com/java-json-tools/jackson-coreutils | JSON Pointer (RFC 6901) and numeric JSON equivalence for Jackson (2.2.x) | Java | 6 | 2020-05-27 |  |  | serialization,standards | archived | 2026-05-17 | stale |
