@@ -4,9 +4,9 @@ title: Archived tools
 type: index
 status: stable
 created: 2026-05-15
-updated: 2026-12-15
+updated: 2026-12-16
 total_active: 0
-total_archived: 86
+total_archived: 90
 ---
 
 # Archived tools
@@ -64,6 +64,9 @@ Repos that are archived on GitHub, removed, or stale (no push in >3 years), or t
 | opencode-ai-opencode | opencode-ai/opencode | https://github.com/opencode-ai/opencode | A powerful AI coding agent | Go | 12586 | 2025-09-18 |  |  | agents,ai-applications,go,llm | archived | 2026-05-17 | repo_archived |
 | openlrsng-openlrsng | openLRSng/openLRSng | https://github.com/openLRSng/openLRSng | Configurable firmware for openLRS long-range radio transmitters and receivers used in RC aircraft. | C | 290 | 2018-11-22 | embedded-firmware | tool | c,drones,embedded,infrastructure,radio-sdr | archived | 2026-09-16 | stale |
 | opensanctions-everypolitician.org | opensanctions/everypolitician.org | https://github.com/opensanctions/everypolitician.org | Site and dataset mapping political office-holders across countries, published as reusable structured data. | TypeScript | 27 | 2026-12-07 | investigative-data | tool | knowledge-systems,osint,typescript | archived | 2026-12-12 | user_unstarred |
+| openwallet-foundation-acapy | openwallet-foundation/acapy | https://github.com/openwallet-foundation/acapy | Aries Cloud Agent for Python, a server-side foundation for issuing, holding and verifying verifiable credentials over DIDComm. | Python | 496 | 2026-12-14 | decentralized-identity | framework | python,security,verifiable-credentials | archived | 2026-12-16 | user_unstarred |
+| openwallet-foundation-acapy-plugins | openwallet-foundation/acapy-plugins | https://github.com/openwallet-foundation/acapy-plugins | Collection of maintained plugins that extend the ACA-Py Aries agent with extra protocols, storage backends and integrations for verifiable credentials. | Python | 10 | 2026-12-14 | decentralized-identity | library | python,security,verifiable-credentials | archived | 2026-12-16 | user_unstarred |
+| openwallet-foundation-acapy-vc-authn-oidc | openwallet-foundation/acapy-vc-authn-oidc | https://github.com/openwallet-foundation/acapy-vc-authn-oidc | OpenID Connect identity provider that authenticates users by requesting proof from their Aries verifiable credentials, bridging wallets into ordinary OIDC logins. | Python | 157 | 2026-12-07 | decentralized-identity | tool | python,security,standards,verifiable-credentials | archived | 2026-12-16 | user_unstarred |
 | openwallet-foundation-bifold-wallet | openwallet-foundation/bifold-wallet | https://github.com/openwallet-foundation/bifold-wallet | Extensible React Native digital wallet for holding and presenting verifiable credentials, usable as the base for a branded identity wallet. | TypeScript | 204 | 2026-11-04 | decentralized-identity | tool | react-native,security,typescript,verifiable-credentials | archived | 2026-11-25 | user_unstarred |
 | openwallet-foundation-credo-ts | openwallet-foundation/credo-ts | https://github.com/openwallet-foundation/credo-ts | TypeScript framework for decentralized identity, implementing DIDComm, AnonCreds and OpenID4VC so apps can issue, hold and verify credentials. | TypeScript | 363 | 2026-12-04 | decentralized-identity | framework | security,typescript,verifiable-credentials | archived | 2026-12-05 | user_unstarred |
 | p-e-w-heretic | p-e-w/heretic | https://github.com/p-e-w/heretic | Automatic abliteration tool that removes refusal behaviour from transformer language models without retraining them. | Python | 43434 | 2026-11-28 | model-optimization | tool | ai-applications,llm,model-inference,python | archived | 2026-11-28 | repo_archived |
@@ -79,6 +82,7 @@ Repos that are archived on GitHub, removed, or stale (no push in >3 years), or t
 | scodec-scodec-protocols | scodec/scodec-protocols | https://github.com/scodec/scodec-protocols | Provides domain models and codecs for common protocols | Scala | 28 | 2021-10-23 |  |  | developer-tooling,scala | archived | 2026-05-17 | repo_archived |
 | sensiasoft-lib-swe-common | sensiasoft/lib-swe-common | https://github.com/sensiasoft/lib-swe-common | Full Java implementation of the SWE Common Data Model | Java | 10 | 2020-08-17 |  |  | developer-tooling | archived | 2026-05-17 | stale |
 | shastick-zio-prefetcher | Shastick/zio-prefetcher | https://github.com/Shastick/zio-prefetcher | When caching is not enough | Scala | 17 | 2022-05-27 |  |  | developer-tooling,fp-scala,scala | archived | 2026-05-17 | stale |
+| spec-kitty-spec-kitty | spec-kitty/spec-kitty | https://github.com/spec-kitty/spec-kitty | Spec-driven development workflow for coding agents, with a Kanban dashboard, git worktrees and auto-merge across Claude, Cursor and Codex. | Python | 1778 | 2026-12-14 | spec-driven-development | tool | ai-applications,coding-agents,developer-tooling,python,spec-driven-development | archived | 2026-12-16 | user_unstarred |
 | streamsdkcom-streamsdk | StreamSDKcom/StreamSDK | https://github.com/StreamSDKcom/StreamSDK | This is StreamSDK (currently for Unity); a programmable, real-time interactive streaming engine | C# | 54 | 2020-09-14 |  |  | infrastructure | archived | 2026-05-17 | stale |
 | tenable-terrascan | tenable/terrascan | https://github.com/tenable/terrascan | Detect compliance and security violations across Infrastructure as Code to mitigate risk before provisioning cloud nativ | Go | 5211 | 2025-11-20 |  |  | go,infrastructure,kubernetes,security,terraform | archived | 2026-05-17 | repo_archived |
 | terrastruct-d2 | terrastruct/d2 | https://github.com/terrastruct/d2 | D2 is a modern diagram scripting language that turns text to diagrams | Go | 23706 | 2026-04-24 | async-runtimes | unsorted | developer-tooling,go,language-runtimes | archived | 2026-09-15 | user_unstarred |
