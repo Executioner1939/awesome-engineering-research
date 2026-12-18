@@ -4,9 +4,9 @@ title: Archived tools
 type: index
 status: stable
 created: 2026-05-15
-updated: 2026-12-17
+updated: 2026-12-18
 total_active: 0
-total_archived: 90
+total_archived: 92
 ---
 
 # Archived tools
@@ -17,6 +17,7 @@ Repos that are archived on GitHub, removed, or stale (no push in >3 years), or t
 | id | full_name | url | description | language | stars | last_pushed | category | kind | labels | status | last_seen | reason |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | affaan-m-everything-claude-code | affaan-m/everything-claude-code | https://github.com/affaan-m/everything-claude-code | The agent harness performance optimization system | JavaScript | 185560 | 2026-05-17 | agent-frameworks | unsorted | agents,ai-applications,developer-tooling,llm,security,typescript,web-perf | archived | 2026-09-15 | user_unstarred |
+| aisstream-ais-message-models | aisstream/ais-message-models | https://github.com/aisstream/ais-message-models | OpenAPI definitions and generated client libraries for the AIS vessel-tracking message models served by aisstream.io. | Java | 30 | 2026-12-03 | radio-sdr | library | infrastructure,java,radio-sdr,standards | archived | 2026-12-18 | repo_archived |
 | alexandru-scala-best-practices | alexandru/scala-best-practices | https://github.com/alexandru/scala-best-practices | A collection of Scala best practices |  | 4356 | 2022-11-09 |  |  | developer-tooling | archived | 2026-05-17 | stale |
 | amitkaps-hackermath | amitkaps/hackermath | https://github.com/amitkaps/hackermath | Introduction to Statistics and Basics of Mathematics for Data Science - The Hacker's Way | Jupyter Notebook | 1455 | 2017-11-26 |  |  | developer-tooling,python | archived | 2026-05-17 | stale |
 | anymorph-ai-claudable | anymorph-ai/Claudable | https://github.com/anymorph-ai/Claudable | Open-source web app builder that drives local CLI coding agents such as Claude Code, Codex and Gemini CLI to build and deploy products. | TypeScript | 4051 | 2026-11-30 | coding-agents | tool | agents,ai-applications,coding-agents,typescript | archived | 2026-12-06 | user_unstarred |
@@ -35,6 +36,7 @@ Repos that are archived on GitHub, removed, or stale (no push in >3 years), or t
 | dylanaraps-pure-bash-bible | dylanaraps/pure-bash-bible | https://github.com/dylanaraps/pure-bash-bible | 📖 A collection of pure bash alternatives to external processes | Shell | 41578 | 2023-11-28 |  |  | developer-tooling | archived | 2026-05-17 | repo_archived |
 | dylanmckay-protocol | dylanmckay/protocol | https://github.com/dylanmckay/protocol | Easy protocol definitions in Rust | Rust | 193 | 2022-09-11 |  |  | developer-tooling,rust | archived | 2026-05-17 | stale |
 | f-prompts-chat | f/prompts.chat | https://github.com/f/prompts.chat | f.k.a | HTML | 162414 | 2026-05-17 |  |  | ai-applications,frontend,llm,typescript | archived | 2026-05-17 | user_unstarred |
+| femiagbabiaka-shodan-rust | femiagbabiaka/shodan-rust | https://github.com/femiagbabiaka/shodan-rust | Rust client for the Shodan API, querying internet-wide host and service scan data from your own tools. | Rust | 58 | 2024-08-05 | osint-reconnaissance | library | osint,rust,security | archived | 2026-12-18 | user_unstarred |
 | google-labs-code-design-md | google-labs-code/design.md | https://github.com/google-labs-code/design.md | A format specification for describing a visual identity to coding agents | TypeScript | 14137 | 2026-05-08 |  |  | agents,ai-applications,standards,typescript | archived | 2026-05-17 | user_unstarred |
 | googlecloudplatform-terraformer | GoogleCloudPlatform/terraformer | https://github.com/GoogleCloudPlatform/terraformer | CLI tool to generate terraform files from existing infrastructure (reverse Terraform) | Go | 14534 | 2026-03-16 |  |  | cli-tooling,developer-tooling,go,infrastructure,kubernetes,terraform | archived | 2026-05-17 | repo_archived |
 | gsd-build-get-shit-done | gsd-build/get-shit-done | https://github.com/gsd-build/get-shit-done | A light-weight and powerful meta-prompting, context engineering and spec-driven development system for Claude Code by TÂ | JavaScript | 62725 | 2026-05-31 | llm-app-frameworks | unsorted | ai-applications,llm,standards,typescript | archived | 2026-09-15 | repo_archived |
