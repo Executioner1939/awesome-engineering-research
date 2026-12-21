@@ -4,9 +4,9 @@ title: Archived tools
 type: index
 status: stable
 created: 2026-05-15
-updated: 2026-12-20
+updated: 2026-12-21
 total_active: 0
-total_archived: 92
+total_archived: 94
 ---
 
 # Archived tools
@@ -23,6 +23,7 @@ Repos that are archived on GitHub, removed, or stale (no push in >3 years), or t
 | anymorph-ai-claudable | anymorph-ai/Claudable | https://github.com/anymorph-ai/Claudable | Open-source web app builder that drives local CLI coding agents such as Claude Code, Codex and Gemini CLI to build and deploy products. | TypeScript | 4051 | 2026-11-30 | coding-agents | tool | agents,ai-applications,coding-agents,typescript | archived | 2026-12-06 | user_unstarred |
 | aparo-awesome-zio | aparo/awesome-zio | https://github.com/aparo/awesome-zio | A big collection of useful ZIO links | Python | 138 | 2021-12-10 |  |  | developer-tooling,python | archived | 2026-05-17 | stale |
 | assistant-ui-tool-ui | assistant-ui/tool-ui | https://github.com/assistant-ui/tool-ui | UI components for rendering AI tool calls and MCP results inside chat interfaces. | TypeScript | 782 | 2026-08-31 | llm-interfaces | library | ai-applications,frontend,generative-ui,mcp,typescript | archived | 2026-09-26 | repo_archived |
+| aventrix-jnanoid | aventrix/jnanoid | https://github.com/aventrix/jnanoid | Java implementation of NanoID, generating short, URL-friendly random identifiers with a configurable alphabet and secure random source. | Java | 520 | 2023-12-21 | identifier-generation | library | distributed-systems,java | archived | 2026-12-21 | stale |
 | brandonhimpfen-awesome-open-source-drone-firmware | brandonhimpfen/awesome-open-source-drone-firmware | https://github.com/brandonhimpfen/awesome-open-source-drone-firmware | Curated list of open-source drone firmware, flight controllers and UAV development tooling. | Python | 27 | 2026-09-06 | uav-drones | content | drones,embedded,infrastructure,uav | archived | 2026-11-18 | user_unstarred |
 | brandonhimpfen-awesome-swarm-drones | brandonhimpfen/awesome-swarm-drones | https://github.com/brandonhimpfen/awesome-swarm-drones | Curated list of tools, papers and frameworks for swarm drones, multi-UAV systems and coordinated aerial robotics. | Python | 13 | 2026-09-06 | uav-drones | content | algorithms,drones,infrastructure,uav | archived | 2026-11-18 | user_unstarred |
 | calesthio-openmontage | calesthio/OpenMontage | https://github.com/calesthio/OpenMontage | Agentic video production system with 12 pipelines and 700+ skill files that turn a coding assistant into a video editing and generation studio. | Python | 78015 | 2026-11-03 | media-processing | tool | agent-skills,agents,ai-applications,media-processing,python | archived | 2026-11-08 | user_unstarred |
@@ -91,6 +92,7 @@ Repos that are archived on GitHub, removed, or stale (no push in >3 years), or t
 | terrateamio-terrateam | terrateamio/terrateam | https://github.com/terrateamio/terrateam | Terrateam is open-source GitOps infrastructure orchestration | OCaml | 1226 | 2026-05-17 | gitops | tool | infrastructure,terraform | archived | 2026-09-15 | user_unstarred |
 | tiaanduplessis-reading | tiaanduplessis/reading | https://github.com/tiaanduplessis/reading | 📖 |  | 7 | 2020-06-17 |  |  | developer-tooling | archived | 2026-05-17 | repo_archived |
 | timokoesters-nbodysim | timokoesters/nbodysim | https://github.com/timokoesters/nbodysim | Realtime 3D n-body gravitational simulator in Rust that integrates particles on the GPU via wgpu and loads scenarios from config files. | Rust | 511 | 2021-11-04 | physics-simulation | tool | frontend,graphics-3d,math,rust | archived | 2026-11-21 | stale |
+| trustwallet-wallet-core | trustwallet/wallet-core | https://github.com/trustwallet/wallet-core | Cross-platform C++ wallet library handling key derivation, address formats and transaction signing across many blockchains, with Kotlin, Swift and WASM bindings. | C++ | 3607 | 2026-12-17 | blockchain-tooling | library | blockchain,cpp,cryptography,developer-tooling,security | archived | 2026-12-21 | repo_archived |
 | utkarshkukreti-speculate-rs | utkarshkukreti/speculate.rs | https://github.com/utkarshkukreti/speculate.rs | An RSpec inspired minimal testing framework for Rust | Rust | 275 | 2023-05-10 |  |  | developer-tooling,rust | archived | 2026-05-17 | stale |
 | utkarshkukreti-speculate.rs | utkarshkukreti/speculate.rs | https://github.com/utkarshkukreti/speculate.rs | An RSpec inspired minimal testing framework for Rust. | Rust | 275 | 2023-05-10 | async-runtimes | unsorted | language-runtimes,rust | archived | 2026-09-15 | stale |
 | vaaaaanquish-awesome-rust-machinelearning | vaaaaanquish/Awesome-Rust-MachineLearning | https://github.com/vaaaaanquish/Awesome-Rust-MachineLearning | Curated list of machine learning in Rust: crates for deep learning, NLP and image processing, plus papers, talks and discussions. | JavaScript | 2270 | 2023-09-25 | awesome-lists | content | ai-applications,machine-learning,rust | archived | 2026-09-25 | stale |
