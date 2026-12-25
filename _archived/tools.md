@@ -4,9 +4,9 @@ title: Archived tools
 type: index
 status: stable
 created: 2026-05-15
-updated: 2026-12-24
+updated: 2026-12-25
 total_active: 0
-total_archived: 94
+total_archived: 96
 ---
 
 # Archived tools
@@ -31,6 +31,7 @@ Repos that are archived on GitHub, removed, or stale (no push in >3 years), or t
 | charithe-flake4j | charithe/flake4j | https://github.com/charithe/flake4j | Java implementation of the Flake decentralized, k-ordered id generation algorithm | Java | 12 | 2018-12-04 |  |  | developer-tooling | archived | 2026-05-17 | stale |
 | dagrs-dev-dagrs | dagrs-dev/dagrs | https://github.com/dagrs-dev/dagrs | High-performance, Rust-based asynchronous task programming framework implementing Flow-Based Programming for scalable di | Rust | 479 | 2026-01-16 |  |  | async-runtimes,concurrency,developer-tooling,rust,web-perf | archived | 2026-05-17 | repo_archived |
 | daijro-camoufox | daijro/camoufox | https://github.com/daijro/camoufox | Firefox fork with patched fingerprinting surfaces, driven through Playwright for scraping sites that block headless browsers. | C++ | 14409 | 2026-12-12 | browser-automation | tool | anti-bot,browser-automation,cpp,web-extraction,web-scraping | archived | 2026-12-13 | user_unstarred |
+| denji-awesome-http-benchmark | denji/awesome-http-benchmark | https://github.com/denji/awesome-http-benchmark | Curated list of HTTP load-testing and benchmarking tools, from wrk and vegeta to HTTP/2 and HTTP/3 capable clients, plus REST debugging utilities. |  | 3797 | 2026-11-17 | awesome-lists | content | developer-tooling,http,networking,web-perf | archived | 2026-12-25 | user_unstarred |
 | densh-scala-offheap | densh/scala-offheap | https://github.com/densh/scala-offheap | Experimental type-safe off-heap memory for Scala | Scala | 531 | 2019-04-08 |  |  | developer-tooling,scala | archived | 2026-05-17 | repo_archived |
 | diesel-rs-diesel-async | diesel-rs/diesel_async | https://github.com/diesel-rs/diesel_async | Diesel async connection implementation | Rust | 809 | 2026-04-30 |  |  | async-runtimes,concurrency,developer-tooling,rust | archived | 2026-05-17 | user_unstarred |
 | diesel-rs-diesel_async | diesel-rs/diesel_async | https://github.com/diesel-rs/diesel_async | Diesel async connection implementation | Rust | 829 | 2026-11-24 | relational-databases | library | language-runtimes,rust | archived | 2026-11-24 | repo_archived |
@@ -97,6 +98,7 @@ Repos that are archived on GitHub, removed, or stale (no push in >3 years), or t
 | utkarshkukreti-speculate.rs | utkarshkukreti/speculate.rs | https://github.com/utkarshkukreti/speculate.rs | An RSpec inspired minimal testing framework for Rust. | Rust | 275 | 2023-05-10 | async-runtimes | unsorted | language-runtimes,rust | archived | 2026-09-15 | stale |
 | vaaaaanquish-awesome-rust-machinelearning | vaaaaanquish/Awesome-Rust-MachineLearning | https://github.com/vaaaaanquish/Awesome-Rust-MachineLearning | Curated list of machine learning in Rust: crates for deep learning, NLP and image processing, plus papers, talks and discussions. | JavaScript | 2270 | 2023-09-25 | awesome-lists | content | ai-applications,machine-learning,rust | archived | 2026-09-25 | stale |
 | vectorize-io-hindsight | vectorize-io/hindsight | https://github.com/vectorize-io/hindsight | Agent memory service with Python and TypeScript clients that distils past conversations and tool runs into memory an agent can learn from. | Python | 64266 | 2026-11-30 | agent-memory | tool | agent-memory,agents,ai-applications,llm,python | archived | 2026-12-02 | user_unstarred |
+| vitalysim-awesome-hacking-resources | vitalysim/Awesome-Hacking-Resources | https://github.com/vitalysim/Awesome-Hacking-Resources | Curated collection of learning resources for offensive security: CTF practice, exploit and buffer-overflow tutorials, privilege escalation and reverse engineering. |  | 17751 | 2026-05-21 | offensive-security | content | ctf,malware-analysis,pentesting,reverse-engineering,security | archived | 2026-12-25 | user_unstarred |
 | vladkopanev-zio-saga | VladKopanev/zio-saga | https://github.com/VladKopanev/zio-saga | Purely Functional Transaction Management In Scala With ZIO | Scala | 230 | 2023-09-14 |  |  | concurrency,distributed-systems,fp-rust,fp-scala,scala | archived | 2026-05-17 | repo_archived |
 | wgmouton-scala-project | wgmouton/scala-project | https://github.com/wgmouton/scala-project |  | Scala | 1 | 2022-08-16 |  |  | developer-tooling,scala | archived | 2026-05-17 | stale |
 | wheaties-twotails | wheaties/TwoTails | https://github.com/wheaties/TwoTails | A Scala compiler plugin for mutual tail recursion | Scala | 88 | 2020-01-13 |  |  | language-runtimes,scala | archived | 2026-05-17 | stale |

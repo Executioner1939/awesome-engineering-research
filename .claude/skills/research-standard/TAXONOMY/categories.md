@@ -179,6 +179,7 @@ Empty sub-headings are dropped. Empty categories are dropped.
 | `tui-libraries` | Terminal UI rendering primitives for building console interfaces: Ratatui, comfy-table, indicatif, kdam, AppCUI |
 | `dependency-management` | Dependency update, version-bump and lockfile tooling: Renovate, Dependabot, cargo-outdated, cargo-edit, npm-check-updates |
 | `release-automation` | Versioning, changelog generation and artifact publishing: semantic-release, release-please, auto-changelog, git-cliff, sbt-sonatype |
+| `performance-testing` | Load generation, benchmarking and latency measurement against running systems: k6, wrk, vegeta, Gatling, Locust, JMeter, database and message-broker benchmark harnesses |
 
 ## Functional programming
 
