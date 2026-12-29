@@ -4,9 +4,9 @@ title: Archived tools
 type: index
 status: stable
 created: 2026-05-15
-updated: 2026-12-28
+updated: 2026-12-29
 total_active: 0
-total_archived: 96
+total_archived: 99
 ---
 
 # Archived tools
@@ -57,6 +57,8 @@ Repos that are archived on GitHub, removed, or stale (no push in >3 years), or t
 | mguenther-idem | mguenther/idem | https://github.com/mguenther/idem | Idem provides decentralized k-ordered ID generation | Java | 14 | 2020-10-13 |  |  | developer-tooling | archived | 2026-05-17 | stale |
 | microsoft-presidio | microsoft/presidio | https://github.com/microsoft/presidio | An open-source framework for detecting, redacting, masking, and anonymizing sensitive data (PII) across text, images, an | Python | 8102 | 2026-05-17 | unsorted | unsorted | developer-tooling,python | archived | 2026-09-15 | user_unstarred |
 | mmenestret-fp-resources | mmenestret/fp-resources | https://github.com/mmenestret/fp-resources | Functional programming great resources |  | 485 | 2020-04-17 |  |  | developer-tooling,fp-scala,scala | archived | 2026-05-17 | stale |
+| moonrepo-moon | moonrepo/moon | https://github.com/moonrepo/moon | A build system and monorepo management tool for the web ecosystem, written in Rust | Rust | 4248 | 2026-12-27 | build-systems | tool | developer-tooling,go,python,rust,typescript | archived | 2026-12-29 | user_unstarred |
+| moonrepo-proto | moonrepo/proto | https://github.com/moonrepo/proto | A pluggable multi-language version manager | Rust | 1476 | 2026-12-28 | monorepo-tooling | tool | go,language-runtimes,rust | archived | 2026-12-29 | user_unstarred |
 | nats-io-nats-java | nats-io/nats.java | https://github.com/nats-io/nats.java | Java client for NATS | Java | 661 | 2026-05-12 |  |  | distributed-systems,nats | archived | 2026-05-17 | user_unstarred |
 | neonpangolin-geospatial-intelligence-library | neonpangolin/geospatial-intelligence-library | https://github.com/neonpangolin/geospatial-intelligence-library | Toolbelt of geospatial intelligence resources for digital investigations: imagery archives, geolocation aids and SOCMINT sources. | HTML | 189 | 2022-01-23 | osint-reconnaissance | content | geospatial,osint,security | archived | 2026-09-16 | stale |
 | neueda-awesome-neo4j | neueda/awesome-neo4j | https://github.com/neueda/awesome-neo4j | A curated list of Neo4j resources |  | 558 | 2020-12-09 |  |  | data-storage,graph-db | archived | 2026-05-17 | stale |
@@ -75,6 +77,7 @@ Repos that are archived on GitHub, removed, or stale (no push in >3 years), or t
 | openwallet-foundation-credo-ts | openwallet-foundation/credo-ts | https://github.com/openwallet-foundation/credo-ts | TypeScript framework for decentralized identity, implementing DIDComm, AnonCreds and OpenID4VC so apps can issue, hold and verify credentials. | TypeScript | 363 | 2026-12-04 | decentralized-identity | framework | security,typescript,verifiable-credentials | archived | 2026-12-05 | user_unstarred |
 | p-e-w-heretic | p-e-w/heretic | https://github.com/p-e-w/heretic | Automatic abliteration tool that removes refusal behaviour from transformer language models without retraining them. | Python | 43434 | 2026-11-28 | model-optimization | tool | ai-applications,llm,model-inference,python | archived | 2026-11-28 | repo_archived |
 | pablosmedina-ckite | pablosmedina/ckite | https://github.com/pablosmedina/ckite | CKite - A JVM implementation of the Raft distributed consensus algorithm written in Scala | Scala | 216 | 2019-01-08 |  |  | distributed-systems,scala | archived | 2026-05-17 | repo_archived |
+| parcadei-continuous-claude-v3 | parcadei/Continuous-Claude-v3 | https://github.com/parcadei/Continuous-Claude-v3 | Claude Code extension pack of skills, sub-agents and hooks that persists session state in ledgers and handoffs so context survives compaction. | Python | 3966 | 2026-11-16 | agent-skills | tool | agent-memory,agent-skills,agents,ai-applications,coding-agents,python | archived | 2026-12-29 | repo_archived |
 | pawurb-channels-console | pawurb/channels-console | https://github.com/pawurb/channels-console | Real-time monitoring, metrics and logs for Rust channels | Rust | 368 | 2025-11-20 |  |  | observability,rust | archived | 2026-05-17 | repo_archived |
 | precog-matryoshka | precog/matryoshka | https://github.com/precog/matryoshka | Generalized recursion schemes and traversals for Scala | Scala | 821 | 2020-04-01 |  |  | developer-tooling,scala | archived | 2026-05-17 | stale |
 | priivacy-ai-spec-kitty | Priivacy-ai/spec-kitty | https://github.com/Priivacy-ai/spec-kitty | Spec-Driven Development for serious software developers | Python | 1235 | 2026-05-17 | unsorted | unsorted | agents,ai-applications,llm,python,standards | archived | 2026-09-15 | user_unstarred |
