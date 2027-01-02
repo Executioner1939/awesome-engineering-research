@@ -4,9 +4,9 @@ title: Archived tools
 type: index
 status: stable
 created: 2026-05-15
-updated: 2027-01-01
+updated: 2027-01-02
 total_active: 0
-total_archived: 100
+total_archived: 101
 ---
 
 # Archived tools
@@ -33,6 +33,7 @@ Repos that are archived on GitHub, removed, or stale (no push in >3 years), or t
 | daijro-camoufox | daijro/camoufox | https://github.com/daijro/camoufox | Firefox fork with patched fingerprinting surfaces, driven through Playwright for scraping sites that block headless browsers. | C++ | 14409 | 2026-12-12 | browser-automation | tool | anti-bot,browser-automation,cpp,web-extraction,web-scraping | archived | 2026-12-13 | user_unstarred |
 | denji-awesome-http-benchmark | denji/awesome-http-benchmark | https://github.com/denji/awesome-http-benchmark | Curated list of HTTP load-testing and benchmarking tools, from wrk and vegeta to HTTP/2 and HTTP/3 capable clients, plus REST debugging utilities. |  | 3797 | 2026-11-17 | awesome-lists | content | developer-tooling,http,networking,web-perf | archived | 2026-12-25 | user_unstarred |
 | densh-scala-offheap | densh/scala-offheap | https://github.com/densh/scala-offheap | Experimental type-safe off-heap memory for Scala | Scala | 531 | 2019-04-08 |  |  | developer-tooling,scala | archived | 2026-05-17 | repo_archived |
+| dhamaniasad-awesome-postgres | dhamaniasad/awesome-postgres | https://github.com/dhamaniasad/awesome-postgres | Curated list of PostgreSQL extensions, tooling, hosting options, client libraries and learning material across the ecosystem. |  | 12211 | 2026-12-01 | awesome-lists | content | data-storage,databases,postgres | archived | 2027-01-02 | user_unstarred |
 | diesel-rs-diesel-async | diesel-rs/diesel_async | https://github.com/diesel-rs/diesel_async | Diesel async connection implementation | Rust | 809 | 2026-04-30 |  |  | async-runtimes,concurrency,developer-tooling,rust | archived | 2026-05-17 | user_unstarred |
 | diesel-rs-diesel_async | diesel-rs/diesel_async | https://github.com/diesel-rs/diesel_async | Diesel async connection implementation | Rust | 829 | 2026-11-24 | relational-databases | library | language-runtimes,rust | archived | 2026-11-24 | repo_archived |
 | dylanaraps-pure-bash-bible | dylanaraps/pure-bash-bible | https://github.com/dylanaraps/pure-bash-bible | 📖 A collection of pure bash alternatives to external processes | Shell | 41578 | 2023-11-28 |  |  | developer-tooling | archived | 2026-05-17 | repo_archived |
